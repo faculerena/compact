@@ -766,17 +766,17 @@
         "utils": "utils_3"
       },
       "locked": {
-        "lastModified": 1795746874,
-        "narHash": "sha256-LUBrvlf69POfXcHLO06rr2QB5jpxpZOkCbJpAjY3VOE=",
-        "owner": "faculerena",
+        "lastModified": 1794331902,
+        "narHash": "sha256-nLXEO6fy7VDHR+au5gFCJ4SZe6RyJD4C88GoqaXNACg=",
+        "owner": "midnightntwrk",
         "repo": "midnight-zkir",
-        "rev": "d636caa57fad756e89fe1f69ec209a43e9bd8ede",
+        "rev": "7a51b3385bbf4bce3604df87a7c70867c9ab43c0",
         "type": "github"
       },
       "original": {
-        "owner": "faculerena",
+        "owner": "midnightntwrk",
+        "ref": "zkir-3.2.1",
         "repo": "midnight-zkir",
-        "rev": "d636caa57fad756e89fe1f69ec209a43e9bd8ede",
         "type": "github"
       }
     },
@@ -814,17 +814,17 @@
         "utils": "utils_5"
       },
       "locked": {
-        "lastModified": 1794331902,
-        "narHash": "sha256-nLXEO6fy7VDHR+au5gFCJ4SZe6RyJD4C88GoqaXNACg=",
-        "owner": "midnightntwrk",
+        "lastModified": 1795746874,
+        "narHash": "sha256-LUBrvlf69POfXcHLO06rr2QB5jpxpZOkCbJpAjY3VOE=",
+        "owner": "faculerena",
         "repo": "midnight-zkir",
-        "rev": "7a51b3385bbf4bce3604df87a7c70867c9ab43c0",
+        "rev": "d636caa57fad756e89fe1f69ec209a43e9bd8ede",
         "type": "github"
       },
       "original": {
-        "owner": "midnightntwrk",
-        "ref": "zkir-3.2.1",
+        "owner": "faculerena",
         "repo": "midnight-zkir",
+        "rev": "d636caa57fad756e89fe1f69ec209a43e9bd8ede",
         "type": "github"
       }
     }
