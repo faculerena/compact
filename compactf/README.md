@@ -8,9 +8,9 @@ included, matches stock byte for byte except for `compiler-commit` in
 ## Install
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/faculerena/compact/compactf-0.36.1/compactf/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/faculerena/compact/compactf-0.37.0/compactf/install.sh | bash
 # a specific version
-curl -fsSL https://raw.githubusercontent.com/faculerena/compact/compactf-0.36.1/compactf/install.sh | bash -s -- --version 0.36.1
+curl -fsSL https://raw.githubusercontent.com/faculerena/compact/compactf-0.37.0/compactf/install.sh | bash -s -- --version 0.37.0
 ```
 
 The installer downloads `compactf-<version>-<target>.tar.gz` from the `fast-<version>`

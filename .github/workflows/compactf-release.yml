@@ -21,7 +21,7 @@ concurrency:
 
 env:
   # the stock release this branch is built from
-  COMPACTF_VERSION: '0.36.1'
+  COMPACTF_VERSION: '0.37.0'
   # compiler flags whose output is also compared with stock, one run per flag
   COMPACTF_EXTRA_COMPARE_FLAGS: ''
 

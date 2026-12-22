@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Install compactf: the Compact compiler with faster compilation and key generation.
 #
-#   curl -fsSL https://raw.githubusercontent.com/faculerena/compact/compactf-0.36.1/compactf/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/faculerena/compact/compactf-0.37.0/compactf/install.sh | bash
 #   curl -fsSL .../install.sh | bash -s -- --version 0.35.0
 #
 # Options:
@@ -19,7 +19,7 @@
 
 set -euo pipefail
 
-DEFAULT_VERSION="0.36.1"
+DEFAULT_VERSION="0.37.0"
 REPO="${COMPACTF_REPO:-faculerena/compact}"
 COMPACTF_HOME="${COMPACTF_HOME:-$HOME/.compactf}"
 BIN_DIR="$HOME/.local/bin"
@@ -129,7 +129,7 @@ cat > "$TMP/compactf" <<'LAUNCHER_EOF'
 set -euo pipefail
 COMPACTF_HOME="${COMPACTF_HOME:-$HOME/.compactf}"
 REPO="${COMPACTF_REPO:-faculerena/compact}"
-INSTALLER="https://raw.githubusercontent.com/$REPO/compactf-0.36.1/compactf/install.sh"
+INSTALLER="https://raw.githubusercontent.com/$REPO/compactf-0.37.0/compactf/install.sh"
 case "$(uname -s)/$(uname -m)" in
   Linux/x86_64|Linux/amd64) TARGET=x86_64-unknown-linux-musl ;;
   Linux/aarch64|Linux/arm64) TARGET=aarch64-unknown-linux-musl ;;
