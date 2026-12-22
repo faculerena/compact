@@ -63,7 +63,14 @@ jobs:
           echo "EXPECTED_COMPILER_VERSION=$EXPECTED" >> "$GITHUB_ENV"
 
       - name: Build
-        run: nix build .#compactc-binary -L
+        run: |
+          # downloads sometimes fail on the hosted runners; what is already built is kept
+          for try in 1 2 3; do
+            nix build .#compactc-binary -L && exit 0
+            echo "::warning::nix build failed (attempt $try of 3)"
+            [ "$try" = 3 ] || sleep 60
+          done
+          exit 1
 
       - name: Package
         run: |
